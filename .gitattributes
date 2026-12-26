@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.hpp text eol=lf
+*.cpp text eol=lf
+*.py text eol=lf
+checksums/*.txt text eol=lf
